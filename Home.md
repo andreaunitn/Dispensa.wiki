@@ -1,4 +1,4 @@
-## Project: La Dispensa - un’app che ogni giorno seleziona le ricette migliori per il tuo pranzo e per la tua cena
+## Project: la Dispensa - un’app che ogni giorno seleziona le ricette migliori per il tuo pranzo e per la tua cena
 
 Team members:
 * Paolo Aliprandi 209404
