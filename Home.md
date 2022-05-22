@@ -12,7 +12,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 Team members:
 
 | Nome e Cognome | Mail | Matricola | Github |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | Paolo Aliprandi | [paolo.aliprandi@studenti.unitn.it](paolo.aliprandi@studenti.unitn.it) | 209404 | [iPaoloTM](https://github.com/iPaoloTM)
 | Letizia Girardi | [letizia.girardi@studenti.unitn.it](letizia.girardi@studenti.unitn.it) | 213934 | [letiziagirardi](https://github.com/letiziagirardi)
 | Michele Lamon | [michele.lamon@studenti.unitn.it](michele.lamon@studenti.unitn.it) | 209396 | [gelsounitn](https://github.com/gelsounitn)
