@@ -3,10 +3,10 @@
 La Dispensa: un’app che ogni giorno seleziona le ricette migliori per il tuo pranzo e per la tua cena
 
 Team members:
-* Paolo Aliprandi 209404
-* Letizia Girardi 213934
-* Michele Lamon 209396
-* Andrea Tomasoni 209443
+* Paolo Aliprandi 209404 - [mail](paolo.aliprandi@studenti.unitn.it)
+* Letizia Girardi 213934 - [mail](letizia.girardi@studenti.unitn.it) 
+* Michele Lamon 209396 - [mail](michele.lamon@studenti.unitn.it)
+* Andrea Tomasoni 209443 - [mail](andrea.tomasoni-1@studenti.unitn.it)
 
 ### Links:
 * [Documentazione apiary](https://dispensa.docs.apiary.io)
