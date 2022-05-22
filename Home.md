@@ -7,3 +7,20 @@ Team members:
 * Letizia Girardi 213934
 * Michele Lamon 209396
 * Andrea Tomasoni 209443
+
+### Links:
+* Documentazione apiary:
+* Deploy Heroku:
+* Backlog e sprint backlog: 
+* Sprint 1:
+* Sprint 2:
+* Testing: 
+
+### Architettura:
+* Database: MongoDB
+* Backend: API REST (NodeJS + Express + Mongoose) + [Testing ...]
+* Frontend: Web App
+* Documentazione: Swagger
+* Continuous Deployment: Heroku
+
+### Organizzazione Repository:
