@@ -11,9 +11,6 @@ Vi sarà un sistema di notifica per cibi in scadenza che permetterà di evitare 
 
 I servizi descritti finora sono pubblici: non necessitano di alcuna registrazione. Servizi aggiuntivi, quali monitoraggio soldi spesi, tracciamento apporto quotidiano di micro e macro nutrienti, esportazione dati personali ed inserimento nuove ricette sono disponibili solo con un’area personale.
 
-***
-
-
 ## Team members:
 
 | Nome e Cognome | Mail | Matricola | Github |
