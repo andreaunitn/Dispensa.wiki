@@ -16,6 +16,10 @@ Team members:
 * Sprint 2:
 * Testing: 
 
+
+***
+
+
 ### Architettura:
 * Database: MongoDB
 * Backend: API REST (NodeJS + Express + Mongoose) + [Testing ...]
@@ -46,15 +50,18 @@ Noi definiamo "done" come:
 * La documentazione è stata vista e approvata da almeno altri due membri del team
 * Il database è stato progettato e integrato per supportare la funzionalità in questione
 
+
+***
+
+
 ## Sprint #1
 
 Il nostro goal per questo sprint è stato:
-* implementazione funzionalità “core” della WebApp
-> consigliare ricette
-> verificare fattibilità di una ricetta
-> inserire ingredienti acquistati
-> modificare lista ingredienti acquistati
-> visualizzazione degli ingredienti posseduti
+* consigliare ricette
+* verificare fattibilità di una ricetta
+* inserire ingredienti acquistati
+* modificare lista ingredienti acquistati
+* visualizzazione degli ingredienti posseduti
 * sviluppo UI
 * progettazione database 
 * implementazione metodi REST
