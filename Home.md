@@ -29,10 +29,6 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 * Sprint 1 - [Project Board](https://github.com/andreaunitn/Dispensa/projects/1)
 * Sprint 1 - [Testing]
 
-
-***
-
-
 ## Architettura:
 * Database: MongoDB
 * Backend: API REST (NodeJS + Express + Mongoose) + [Testing ...]
@@ -40,11 +36,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 * Documentazione: Swagger
 * Continuous Deployment: Heroku
 
-***
-
 ## Organizzazione Repository
-
-***
 
 ## Strategia di branching
 
@@ -58,8 +50,6 @@ Sono stati utilizzati principalmente i seguenti modelli di workflow:
 2. un secondo modello utilizzato è il modello “**Git-Feature Branch Workflow**”. Questa strategia prevede la creazione di branch dedicati a specifiche feature. Una volta che la feature è conclusa, il branch si chiude e si aggiorna il main branch tramite il comando merge. Si è rivelato molto utile nella divisione del lavoro tra i membri del gruppo. Questa tecnica è stata preferita in modo da evitare la “Master only 
 
 <img width="372" alt="Schermata 2022-05-22 alle 18 44 56" src="https://user-images.githubusercontent.com/43711362/169706298-8b497539-e3b4-492c-a01a-05bda0694bb9.png">
-
-***
 
 ## Definizione di Done
 
