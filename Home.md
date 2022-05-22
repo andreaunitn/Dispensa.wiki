@@ -33,7 +33,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 ***
 
 
-### Architettura:
+## Architettura:
 * Database: MongoDB
 * Backend: API REST (NodeJS + Express + Mongoose) + [Testing ...]
 * Frontend: Web App
