@@ -9,12 +9,12 @@ Team members:
 * Andrea Tomasoni 209443
 
 ### Links:
-* Documentazione apiary:
-* Deploy Heroku:
-* Backlog e sprint backlog: 
-* Sprint 1:
-* Sprint 2:
-* Testing: 
+* [Documentazione apiary](dispensa.apiary.io)
+* [Deploy Heroku]()
+* [Backlog e sprint backlog](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit?usp=sharing)
+* [Sprint 1]
+* [Sprint 2]
+* [Testing]
 
 
 ***
