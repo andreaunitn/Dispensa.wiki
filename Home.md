@@ -10,10 +10,12 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 
 
 Team members:
-* Paolo Aliprandi 209404 - [paolo.aliprandi@studenti.unitn.it](paolo.aliprandi@studenti.unitn.it)
-* Letizia Girardi 213934 - [letizia.girardi@studenti.unitn.it](letizia.girardi@studenti.unitn.it) 
-* Michele Lamon 209396 - [michele.lamon@studenti.unitn.it](michele.lamon@studenti.unitn.it)
-* Andrea Tomasoni 209443 - [andrea.tomasoni-1@studenti.unitn.it](andrea.tomasoni-1@studenti.unitn.it)
+
+| Nome e Cognome | Mail | Matricola | Github |
+| Paolo Aliprandi | [paolo.aliprandi@studenti.unitn.it](paolo.aliprandi@studenti.unitn.it) | 209404 | [iPaoloTM](https://github.com/iPaoloTM)
+| Letizia Girardi | [letizia.girardi@studenti.unitn.it](letizia.girardi@studenti.unitn.it) | 213934 | [letiziagirardi](https://github.com/letiziagirardi)
+| Michele Lamon | [michele.lamon@studenti.unitn.it](michele.lamon@studenti.unitn.it) | 209396 | [gelsounitn](https://github.com/gelsounitn)
+| Andrea Tomasoni | [andrea.tomasoni-1@studenti.unitn.it](andrea.tomasoni-1@studenti.unitn.it) |209443 | [andreaunitn](https://github.com/andreaunitn)
 
 ### Links:
 * [Documentazione apiary](https://dispensa.docs.apiary.io)
