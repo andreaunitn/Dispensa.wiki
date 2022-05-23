@@ -40,7 +40,7 @@ Sono stati utilizzati principalmente i seguenti modelli di workflow:
 
 <img width="580" alt="Schermata 2022-05-22 alle 18 44 01" src="https://user-images.githubusercontent.com/43711362/169706285-8ad1bf04-b5cd-421c-a4fe-cdbb29a159de.png">
 
-2. un secondo modello utilizzato è il modello “**Git-Feature Branch Workflow**”. Questa strategia prevede la creazione di branch dedicati a specifiche feature. Una volta che la feature è conclusa, il branch si chiude e si aggiorna il main branch tramite il comando merge. Si è rivelato molto utile nella divisione del lavoro tra i membri del gruppo. Questa tecnica è stata preferita in modo da evitare la “Master only 
+2. un secondo modello utilizzato è il modello “**Git-Feature Branch Workflow**”. Questa strategia prevede la creazione di branch dedicati a specifiche feature. Una volta che la feature è conclusa, il branch viene chiuso e si aggiorna il branch master tramite un comando merge. Si è rivelato molto utile nella divisione del lavoro tra i membri del gruppo. Questa tecnica è stata preferita in modo da evitare la “Master only strategy”, ovvero quella tecnica che prevede di lavorare sempre su un solo branch: il branch master. 
 
 <img width="372" alt="Schermata 2022-05-22 alle 18 44 56" src="https://user-images.githubusercontent.com/43711362/169706298-8b497539-e3b4-492c-a01a-05bda0694bb9.png">
 
