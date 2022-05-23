@@ -39,16 +39,19 @@ root
 ├── Immagini                        //immagini per UI e logo
 │   └── forchetta.png
 ├── README.md
+├── documentation                   //Documentazione Swagger + Apiary
+│   ├── apiary.apib                 //File apiary per documentazione
+│   ├── swagger-def.js              //File per generazione swagger.json
+│   └── swagger.json                //Documentazione swagger
+│
 ├── backend
-│   ├── apiary.apib                 //File documentazione Apiary
 │   ├── db.js                       //Configurazione MongoDB
 │   ├── home.js                     //Server      
 │   ├── insert.js                   //File per inserire ricette nel database
 │   ├── package.json                //Dipendenze
-│   ├── ricette.js                  //*
-│   ├── schemas.js                  //schema mongoose per le ricette
-│   ├── swagger-def.js              //*
-│   └── swagger.json                //*
+│   ├── ricette.js                  //File API per ricette
+│   └── schemas.js                  //Schema mongoose per le ricette
+│ 
 ├── frontend                       
 │   ├── acquisti.html               //pagina principale UI
 │   ├── dispensa.html               //pagina secondaria UI
@@ -57,7 +60,6 @@ root
 │   └─ [...]
 │ 
 ├── package-lock.json               //Dipendenze
-├── prova.txt                       //Junk file
 └── spazzatura.txt                  //Junk file
 
  ```
