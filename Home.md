@@ -21,7 +21,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 | Andrea Tomasoni | [andrea.tomasoni-1@studenti.unitn.it](andrea.tomasoni-1@studenti.unitn.it) |209443 | [andreaunitn](https://github.com/andreaunitn)
 
 ## Links utili:
-* Wiki [https://github.com/andreaunitn/Dispensa/wiki](https://github.com/andreaunitn/Dispensa/wiki)
+* Wiki [Repository Wiki](https://github.com/andreaunitn/Dispensa/wiki)
 * Documentazione apiary [Documentazione apiary](https://dispensa.docs.apiary.io)
 * Deploy Heroku 
 * Backlog e sprint backlog [Google Sheets](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit?usp=sharing)
