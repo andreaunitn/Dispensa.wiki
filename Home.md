@@ -31,6 +31,34 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 
 ## Organizzazione Repository
 
+In questa repository del nostro progetto si trova il codice backend e frontend. 
+Il codice del frontend (HTML) si trova all'interno della cartella "frontend" mentre il codice delle api (nodejs + mongoose + express, inclusa la documentazione Swagger) si trova nella cartella "backend".
+
+.
+├── Immagini                        //immagini per UI e logo
+│   └── forchetta.png
+├── README.md
+├── backend
+│   ├── apiary.apib                 //File documentazione Apiary
+│   ├── db.js                       //Configurazione MongoDB
+│   ├── home.js                     //Server      
+│   ├── insert.js                   //File per inserire ricette nel database
+│   ├── package.json                //Dipendenze
+│   ├── ricette.js                  //*
+│   ├── schemas.js                  //schema mongoose per le ricette
+│   ├── swagger-def.js              //*
+│   └── swagger.json                //*
+├── frontend                       
+│   ├── acquisti.html               //pagina principale UI
+│   ├── dispensa.html               //pagina secondaria UI
+│   └── home.html                   //pagina secondaria UI
+├── node_modules                    //Librerie Node.js
+│   └─ [...]
+│ 
+├── package-lock.json               //Dipendenze
+├── prova.txt                       //Junk file
+└── spazzatura.txt                  //Junk file
+
 ## Strategia di branching
 
 Ogni membro del team ha pubblicato, condiviso, esaminato ed eseguito modifiche al codice tramite rami Git condivisi con gli altri partecipanti. Adottando un’adeguata strategia di branching, abbiamo collaborato efficacemente dedicando più tempo possibile allo sviluppo del codice. 
