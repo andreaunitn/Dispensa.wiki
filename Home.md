@@ -35,7 +35,7 @@ In questa repository del nostro progetto si trova il codice backend e frontend.
 Il codice del frontend (HTML) si trova all'interno della cartella "frontend" mentre il codice delle api (nodejs + mongoose + express, inclusa la documentazione Swagger) si trova nella cartella "backend".
 
 ```
-.
+root
 ├── Immagini                        //immagini per UI e logo
 │   └── forchetta.png
 ├── README.md
