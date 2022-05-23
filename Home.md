@@ -29,13 +29,6 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 * Sprint 1 - [Project Board](https://github.com/andreaunitn/Dispensa/projects/1)
 * Sprint 1 - [Testing]
 
-## Architettura:
-* Database: MongoDB
-* Backend: API REST (NodeJS + Express + Mongoose) + [Testing ...]
-* Frontend: Web App
-* Documentazione: Swagger
-* Continuous Deployment: Heroku
-
 ## Organizzazione Repository
 
 ## Strategia di branching
@@ -50,6 +43,16 @@ Sono stati utilizzati principalmente i seguenti modelli di workflow:
 2. un secondo modello utilizzato è il modello “**Git-Feature Branch Workflow**”. Questa strategia prevede la creazione di branch dedicati a specifiche feature. Una volta che la feature è conclusa, il branch si chiude e si aggiorna il main branch tramite il comando merge. Si è rivelato molto utile nella divisione del lavoro tra i membri del gruppo. Questa tecnica è stata preferita in modo da evitare la “Master only 
 
 <img width="372" alt="Schermata 2022-05-22 alle 18 44 56" src="https://user-images.githubusercontent.com/43711362/169706298-8b497539-e3b4-492c-a01a-05bda0694bb9.png">
+
+## Product Backlog
+ 
+Il Product Backlog consiste in un elenco di attività (Product Backlog Item) ordinato per priorità. Già nella fase precedente del progetto (Milestone #4) è stata compilata una bozza di tale documento. 
+
+Durante questa prima iterazione, come previsto, abbiamo aggiornato la priorità di alcune attività. Il Product Backlog, infatti, deve essere costantemente rivisto e riordinato in base alle necessità degli utenti, del mercato o in base a suggerimenti da parte del team.
+Durante l’implementazione della WebApp ci siamo accorti che alcune user stories dovevano avere la priorità su altre, abbiamo quindi dato precedenza alla loro implementazione ed aggiornato il documento.
+
+Il nuovo documento si trova al seguente link: [product backlog](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=0).
+Possiamo notare che vi è stato un cambiamento di priorità nelle prime attività. Di preciso abbiamo preferito dare precedenza all’inserimento di prodotti acquistati dall’utente e all’eliminazione dei prodotti utilizzati, rispetto alla diversificazione delle ricette. La verifica dei prodotti mancanti per una determinata ricetta ha ottenuto più importanza in quanto è un servizio che la WebApp da anche all’utente non loggato. Spiegato, quindi, il motivo della minore importanza per l’area personale.
 
 ## Definizione di Done
 
