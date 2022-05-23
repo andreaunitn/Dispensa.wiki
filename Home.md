@@ -74,8 +74,11 @@ Sono stati utilizzati principalmente i seguenti modelli di workflow:
 2. un secondo modello utilizzato è il modello “**Git-Feature Branch Workflow**”. Questa strategia prevede la creazione di branch dedicati a specifiche feature. Una volta che la feature è conclusa, il branch viene chiuso e si aggiorna il branch master tramite un comando merge. Si è rivelato molto utile nella divisione del lavoro tra i membri del gruppo. Questa tecnica è stata preferita in modo da evitare la “Master only strategy”, ovvero quella tecnica che prevede di lavorare sempre su un solo branch: il branch master. 
 
 <img  class="image-inline captioned" width="372" alt="Schermata 2022-05-22 alle 18 44 56" src="https://user-images.githubusercontent.com/43711362/169706298-8b497539-e3b4-492c-a01a-05bda0694bb9.png"> 
-<label>Esempio branching secondo il modello “Git-Feature Branch Workflow" - in tale branch é stata implementata la funzione cercaRicette. La funzione permette di cercare una determina ricetta inserita manualmente dall’utente. Affinché la pagina possa essere accessibile tramite un identificatore globale (URL), é stata implementata l’architettura strutturale REST.
-</label>
+
+
+
+Esempio branching secondo il modello “Git-Feature Branch Workflow" - in tale branch é stata implementata la funzione cercaRicette. La funzione permette di cercare una determina ricetta inserita manualmente dall’utente. Affinché la pagina possa essere accessibile tramite un identificatore globale (URL), é stata implementata l’architettura strutturale REST.
+
 
 ## Product Backlog
  
