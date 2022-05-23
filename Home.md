@@ -57,6 +57,7 @@ root
 │   ├── acquisti.html               //pagina principale UI
 │   ├── dispensa.html               //pagina secondaria UI
 │   └── home.html                   //pagina secondaria UI
+│
 ├── node_modules                    //Librerie Node.js
 │   └─ [...]
 │ 
