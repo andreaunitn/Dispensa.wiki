@@ -11,7 +11,7 @@ Vi sarà un sistema di notifica per cibi in scadenza che permetterà di evitare 
 
 I servizi descritti finora sono pubblici: non necessitano di alcuna registrazione. Servizi aggiuntivi, quali monitoraggio soldi spesi, tracciamento apporto quotidiano di micro e macro nutrienti, esportazione dati personali ed inserimento nuove ricette sono disponibili solo con un’area personale.
 
-## Team members:
+## Team members
 
 | Nome e Cognome | Mail | Matricola | Github |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 | Michele Lamon | [michele.lamon@studenti.unitn.it](michele.lamon@studenti.unitn.it) | 209396 | [gelsounitn](https://github.com/gelsounitn)
 | Andrea Tomasoni | [andrea.tomasoni-1@studenti.unitn.it](andrea.tomasoni-1@studenti.unitn.it) |209443 | [andreaunitn](https://github.com/andreaunitn)
 
-## Links utili:
+## Links utili
 * Wiki: [Repository Wiki](https://github.com/andreaunitn/Dispensa/wiki)
 * Documentazione apiary: [Documentazione apiary](https://dispensa.docs.apiary.io)
 * Deploy Heroku 
