@@ -44,7 +44,6 @@ root
 │   ├── apiary.apib                 //File apiary per documentazione
 │   ├── swagger-def.js              //File per generazione swagger.json
 │   └── swagger.json                //Documentazione swagger
-│
 ├── backend
 │   ├── db.js                       //Configurazione MongoDB
 │   ├── home.js                     //Server      
@@ -52,15 +51,12 @@ root
 │   ├── package.json                //Dipendenze
 │   ├── ricette.js                  //File API per ricette
 │   └── schemas.js                  //Schema mongoose per le ricette
-│ 
 ├── frontend                       
 │   ├── acquisti.html               //pagina principale UI
 │   ├── dispensa.html               //pagina secondaria UI
 │   └── home.html                   //pagina secondaria UI
-│
 ├── node_modules                    //Librerie Node.js
-│   └─ [...]
-│ 
+│   └─ [...] 
 ├── package-lock.json               //Dipendenze
 └── spazzatura.txt                  //Junk file
 
