@@ -23,7 +23,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 ## Links utili:
 * Wiki [https://github.com/andreaunitn/Dispensa/wiki](https://github.com/andreaunitn/Dispensa/wiki)
 * Documentazione apiary [Documentazione apiary](https://dispensa.docs.apiary.io)
-* Deploy Heroku [Deploy Heroku]()
+* Deploy Heroku 
 * Backlog e sprint backlog [Google Sheets](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit?usp=sharing)
 * Sprint 1 - [Backlog e planning](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=2133497644)
 * Sprint 1 - [Project Board](https://github.com/andreaunitn/Dispensa/projects/1)
