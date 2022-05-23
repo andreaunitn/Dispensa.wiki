@@ -92,6 +92,7 @@ Possiamo notare che vi è stato un cambiamento di priorità nelle prime attivit�
 ## Definizione di Done
 
 La nostra definizione di "**Done**" prevede che:
+* Il codice relativo alla funzionalità in questione è stato implementato
 * Il codice sia stato testato da chi lo ha fatto e sia funzionante
 * la correzione di precedenti bug/errori conosciuti sia stata dimostrata al team
 * Il codice sia stato letto ed approvato da almeno un altro membro del team
