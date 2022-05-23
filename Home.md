@@ -32,7 +32,8 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 ## Organizzazione Repository
 
 In questa repository del nostro progetto si trova il codice backend e frontend. 
-Il codice del frontend (HTML) si trova all'interno della cartella "frontend" mentre il codice delle api (nodejs + mongoose + express, inclusa la documentazione Swagger) si trova nella cartella "backend".
+Il codice del frontend (HTML) si trova all'interno della cartella "frontend" mentre il codice delle api (nodejs + mongoose + express, inclusa la documentazione Swagger) si trova nella cartella "backend". 
+Abbiamo anche creato una cartella "documentation" contenente i file per la documentazione Swagger + Apiary.
 
 ```
 root
