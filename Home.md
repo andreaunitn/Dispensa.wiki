@@ -38,11 +38,10 @@ Ogni membro del team ha pubblicato, condiviso, esaminato ed eseguito modifiche a
 Sono stati utilizzati principalmente i seguenti modelli di workflow:
 1. il modello più utilizzato durante questo primo Sprint è il modello “**Centralized Workflow**”. Questo modello utilizza una repository centrale, detta master branch, la quale funge da unico punto di ingresso per nuove modifiche al progetto. Ogni membro del gruppo, quando intende apportare delle modifiche, clona la repository centrale e nelle proprie copie locali del progetto, modifica i file e con il comando push carica il lavoro sul branch corrente. Così facendo si ottiene una storia lineare senza necessità di comandi merge. 
 
-<img width="580" alt="Schermata 2022-05-22 alle 18 44 01" src="https://user-images.githubusercontent.com/43711362/169706285-8ad1bf04-b5cd-421c-a4fe-cdbb29a159de.png">
-
 2. un secondo modello utilizzato è il modello “**Git-Feature Branch Workflow**”. Questa strategia prevede la creazione di branch dedicati a specifiche feature. Una volta che la feature è conclusa, il branch viene chiuso e si aggiorna il branch master tramite un comando merge. Si è rivelato molto utile nella divisione del lavoro tra i membri del gruppo. Questa tecnica è stata preferita in modo da evitare la “Master only strategy”, ovvero quella tecnica che prevede di lavorare sempre su un solo branch: il branch master. 
 
-<img width="372" alt="Schermata 2022-05-22 alle 18 44 56" src="https://user-images.githubusercontent.com/43711362/169706298-8b497539-e3b4-492c-a01a-05bda0694bb9.png">
+<img  class="image-inline captioned" width="372" alt="Schermata 2022-05-22 alle 18 44 56" src="https://user-images.githubusercontent.com/43711362/169706298-8b497539-e3b4-492c-a01a-05bda0694bb9.png"> <label>Esempio branching secondo il modello “Git-Feature Branch Workflow” - in tale branch é stata implementata la funzione cercaRicette. La funzione permette di cercare una determina ricetta inserita manualmente dall’utente. Affinché la pagina possa essere accessibile tramite un identificatore globale (URL), é stata implementata l’architettura strutturale REST.
+</label>
 
 ## Product Backlog
  
