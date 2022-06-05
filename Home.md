@@ -156,6 +156,17 @@ Ci riteniamo compiaciuti in particolare della divisione dei compiti: siamo riusc
 # Sprint #2
 
 ## Goal
+## Sprint Planning
+## Test Cases
+## Sprint Review
+## Product Backlog Refinement
+## Sprint Retrospective
 
+***
+
+# Sezione Finale
+
+## Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+## Conclusioni 
  
 
