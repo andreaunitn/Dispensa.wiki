@@ -54,39 +54,7 @@ root
 │   ├── tokenChecker.js
 │   └── users.js
 ├── coverage
-│   ├── clover.xml
-│   ├── coverage-final.json
-│   ├── lcov-report
-│   │   ├── authentication.js.html
-│   │   ├── backend
-│   │   │   ├── authentication.js.html
-│   │   │   ├── db.js.html
-│   │   │   ├── home.js.html
-│   │   │   ├── index.html
-│   │   │   ├── ingredienti.js.html
-│   │   │   ├── ricette.js.html
-│   │   │   ├── schemas.js.html
-│   │   │   ├── tokenChecker.js.html
-│   │   │   └── users.js.html
-│   │   ├── base.css
-│   │   ├── block-navigation.js
-│   │   ├── db.js.html
-│   │   ├── favicon.png
-│   │   ├── home.js.html
-│   │   ├── index.html
-│   │   ├── ingredienti.js.html
-│   │   ├── prettify.css
-│   │   ├── prettify.js
-│   │   ├── ricette.js.html
-│   │   ├── schemas.js.html
-│   │   ├── sort-arrow-sprite.png
-│   │   ├── sorter.js
-│   │   ├── test
-│   │   │   ├── index.html
-│   │   │   └── sum.js.html
-│   │   ├── tokenChecker.js.html
-│   │   └── users.js.html
-│   └── lcov.info
+│   └──[...]
 ├── documentation
 │   ├── apiary.apib
 │   ├── swagger-def.js
