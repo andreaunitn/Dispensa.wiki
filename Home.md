@@ -1,4 +1,5 @@
-# Project Idea
+#Sezione Introduttiva
+## Project Idea
 
 Il servizio proposto permette all’utente di ottenere suggerimenti di ricette basandosi su ingredienti posseduti. La Webapp è strutturata in modo tale da analizzare gli ingredienti posseduti da un utente e, se richiesto dall’utente, consigliare nuove ricette. L’utente dovrà provvedere all’inserimento degli ingredienti acquistati e disponibili nella cosiddetta “dispensa virtuale”. Da qui il nome del servizio “La Dispensa”.
 
@@ -23,11 +24,14 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 ## Links utili
 * Wiki: [Repository Wiki](https://github.com/andreaunitn/Dispensa/wiki)
 * Documentazione apiary: [Documentazione apiary](https://dispensa.docs.apiary.io)
-* Deploy Heroku 
+* Deploy Heroku [Dispensa CD](http://ladispensa.herokuapp.com)
 * Backlog e sprint backlog: [Google Sheets](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit?usp=sharing)
 * Sprint 1: [Backlog e planning](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=2133497644)
 * Sprint 1: [Project Board](https://github.com/andreaunitn/Dispensa/projects/1)
 * Sprint 1: [Testing](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1417332111)
+* Sprint 2: [Backlog e planning](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid= 1180303974)
+* Sprint 2: [Project Board](https://github.com/andreaunitn/Dispensa/projects/2)
+* Sprint 2: [Testing](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1773631951)
 
 ## Organizzazione Repository
 
