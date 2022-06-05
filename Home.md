@@ -39,30 +39,89 @@ Durante il secondo sprint, è stata aggiunta anche la cartella "test", contenent
 
 ```
 root
-├── Immagini                        //immagini per UI e logo
-│   └── forchetta.png
+├── Procfile
 ├── README.md
-├── documentation                   //Documentazione Swagger + Apiary
-│   ├── apiary.apib                 //File apiary per documentazione
-│   ├── swagger-def.js              //File per generazione swagger.json
-│   └── swagger.json                //Documentazione swagger
 ├── backend
-│   ├── db.js                       //Configurazione MongoDB
-│   ├── home.js                     //Server      
-│   ├── insert.js                   //File per inserire ricette nel database
-│   ├── package.json                //Dipendenze
-│   ├── ricette.js                  //File API per ricette
-│   └── schemas.js                  //Schema mongoose per le ricette
-├── frontend                       
-│   ├── acquisti.html               //pagina principale UI
-│   ├── dispensa.html               //pagina secondaria UI
-│   └── home.html                   //pagina secondaria UI
-├── node_modules                    //Librerie Node.js
-│   └─ [...] 
-├── package-lock.json               //Dipendenze
-└── spazzatura.txt                  //Junk file
+│   ├── authentication.js
+│   ├── db.js
+│   ├── home.js
+│   ├── ingredienti.js
+│   ├── insert_ingredients.js
+│   ├── insert_recipes.js
+│   ├── package.json
+│   ├── ricette.js
+│   ├── schemas.js
+│   ├── tokenChecker.js
+│   └── users.js
+├── coverage
+│   ├── clover.xml
+│   ├── coverage-final.json
+│   ├── lcov-report
+│   │   ├── authentication.js.html
+│   │   ├── backend
+│   │   │   ├── authentication.js.html
+│   │   │   ├── db.js.html
+│   │   │   ├── home.js.html
+│   │   │   ├── index.html
+│   │   │   ├── ingredienti.js.html
+│   │   │   ├── ricette.js.html
+│   │   │   ├── schemas.js.html
+│   │   │   ├── tokenChecker.js.html
+│   │   │   └── users.js.html
+│   │   ├── base.css
+│   │   ├── block-navigation.js
+│   │   ├── db.js.html
+│   │   ├── favicon.png
+│   │   ├── home.js.html
+│   │   ├── index.html
+│   │   ├── ingredienti.js.html
+│   │   ├── prettify.css
+│   │   ├── prettify.js
+│   │   ├── ricette.js.html
+│   │   ├── schemas.js.html
+│   │   ├── sort-arrow-sprite.png
+│   │   ├── sorter.js
+│   │   ├── test
+│   │   │   ├── index.html
+│   │   │   └── sum.js.html
+│   │   ├── tokenChecker.js.html
+│   │   └── users.js.html
+│   └── lcov.info
+├── documentation
+│   ├── apiary.apib
+│   ├── swagger-def.js
+│   └── swagger.json
+├── frontend
+│   ├── acquisti.html
+│   ├── dispensa.html
+│   ├── error.html
+│   ├── header.html
+│   ├── home.html
+│   ├── login.html
+│   ├── myProfile.html
+│   ├── register.html
+│   ├── script
+│   │   ├── auth_script.js
+│   │   └── script.js
+│   └── style
+│       ├── auth_style.css
+│       └── style.css
+├── index.js
+├── node_modules
+│   └── [...]   
+├── package-lock.json
+├── package.json
+├── spazzatura.txt
+└── test
+    ├── api_test.js
+    ├── authentication.test.js
+    ├── dbconnection.test.js
+    ├── inserimento_ricette.test.js
+    ├── pagina_inesistente.test.js
+    ├── ricerca_ricette.test.js
+    └── users.test.js
 
- ```
+```
 
 ## Strategia di branching
 
