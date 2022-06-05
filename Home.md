@@ -33,7 +33,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 
 In questa repository del nostro progetto si trova il codice backend e frontend. 
 Il codice del frontend (HTML) si trova all'interno della cartella "frontend" mentre il codice delle api (nodejs + mongoose + express, inclusa la documentazione Swagger) si trova nella cartella "backend".
-La cartella frontend contiene i file html, che sono stati separati dai file javascript e CSS per implementare il principio di separazione degli interessi [(SoC principle)](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD04xx/EWD447.html).
+La cartella frontend contiene i file html, che sono stati separati dai file javascript e CSS per implementare il principio di separazione degli interessi ([SoC principle](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD04xx/EWD447.html)).
 Vi è anche una cartella "documentation" contenente i file per la documentazione Swagger + Apiary.
 Durante il secondo sprint, è stata aggiunta anche la cartella "test", contenente i file necessari per il testing con jest.
 
