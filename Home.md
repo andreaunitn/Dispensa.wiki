@@ -185,6 +185,20 @@ Ci riteniamo compiaciuti in particolare della divisione dei compiti: siamo riusc
 # Sprint #2
 
 ## Goal
+
+Il nostro team ha fissato come goal di questo secondo sprint il naturale proseguo di ciò che è stato raggiunto nel primo Sprint. Tenendo ben presente il framework dello sviluppo di un earliest testable product, il nostro team ha deciso di proseguire ad implementare le funzioni che avrebbero reso utile, per l’utente finale, il nostro prodotto software.
+Innanzitutto, abbiamo deciso di fixare e perfezionare quegli errori e quelle sbavature che erano rimaste dal primo Sprint: pur ritenendo di aver realizzato un prodotto completo e funzionante, diverso da un mockup, ci siamo resi conto della presenza di bug e incoerenze logiche ma, per essere un primo Sprint, abbiamo convenuto che fosse normale avere modi per migliorare la nostra applicazione.
+Abbiamo poi deciso di implementare una componente molto importante per l’utente: l’area personale, così da rendere disponibile una zona in cui mantenere salvate le informazioni personali e i dati relativi alla webapp; il che ha reso necessario l’implementazione di un metodo per l’autenticazione: l’uso dei bearer token JWT.
+Infine, il nostro team si è dedicato al perfezionamento del servizio di Continuous Delivery and Deployment Heroku e all’implementazione del servizio di Continuous Integration grazie alle Github Actions, con l’integrazione dei testing eseguiti col framework javascript consigliato a lezione: jest. Abbiamo quindi completato la pipeline. 
+
+Il nostro goal per questo sprint è quindi stato:
+* verificare prodotti mancanti per una ricetta
+* permettere l'inserimento di ricette nuove
+* fixare e rivedere errori e bug
+* implementare l’area personale (sign-in/log-in/log-out)
+* rendere non device-dependent la possibilità di accedere e modificare la lista dei propri ingredienti nella dispensa virtuale
+testare le API con jest
+
 ## Sprint Planning
 ## Test Cases
 ## Sprint Review
