@@ -22,12 +22,12 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 * Documentazione apiary: [Documentazione apiary](https://dispensa.docs.apiary.io)
 * Deploy Heroku [Dispensa CD](http://ladispensa.herokuapp.com)
 * Backlog e sprint backlog: [Google Sheets](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit?usp=sharing)
-* Sprint 1: [Backlog e planning](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=2133497644)
-* Sprint 1: [Project Board](https://github.com/andreaunitn/Dispensa/projects/1)
-* Sprint 1: [Testing](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1417332111)
-* Sprint 2: [Backlog e planning](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1180303974)
-* Sprint 2: [Project Board](https://github.com/andreaunitn/Dispensa/projects/2)
-* Sprint 2: [Testing](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1773631951)
+* Sprint 1: [Backlog e planning #1](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=2133497644)
+* Sprint 1: [Project Board #1](https://github.com/andreaunitn/Dispensa/projects/1)
+* Sprint 1: [Testing #1](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1417332111)
+* Sprint 2: [Backlog e planning #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1180303974)
+* Sprint 2: [Project Board #2](https://github.com/andreaunitn/Dispensa/projects/2)
+* Sprint 2: [Testing #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1773631951)
 
 ## Organizzazione Repository
 
