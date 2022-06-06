@@ -276,29 +276,29 @@ Infine, il nostro team ha svolto un meeting per raccogliere le considerazioni di
 
 Cosa ha funzionato:
 
-Siamo davvero soddisfatti di come abbiamo collaborato in squadra. 
+* Siamo davvero soddisfatti di come abbiamo collaborato in squadra. 
 Nonostante l’interazione di persona sia stata rara, abbiamo lavorato insieme e separatamente: ognuno ha lavorato svolgendo diligentemente le proprie mansioni e, ad ogni merge, i singoli diversi file si tramutavano nella loro versione finale e soprattutto funzionante. In questo modo, abbiamo ridotto al minimo il numero di merge conflict.
 
-Ad ogni SCRUM meeting, riportare il proprio lavoro verso gli altri membri del team ha reso la collaborazione più trasparente, migliorando il clima generale, e soprattutto ha fatto sì che ognuno fosse a conoscenza dei compiti svolti dagli altri. Questo ci ha permesso ad ognuno di avere sempre una visione generale dello stato corrente del progetto, senza intaccare la produttività dei singoli.
+* Ad ogni SCRUM meeting, riportare il proprio lavoro verso gli altri membri del team ha reso la collaborazione più trasparente, migliorando il clima generale, e soprattutto ha fatto sì che ognuno fosse a conoscenza dei compiti svolti dagli altri. Questo ci ha permesso ad ognuno di avere sempre una visione generale dello stato corrente del progetto, senza intaccare la produttività dei singoli.
 Ognuno di noi aveva il proprio ruolo, ed era fondamentale che lo portasse avanti nel rispetto di tutti. è capitato che qualche giorno qualcuno rimanesse indietro per impegni personali o mancanza di progresso, ma ciò di cui siamo orgogliosi è che il clima di fiducia creatosi ha sempre invogliato a fare di più per portarsi al passo con gli altri.
 
-L’adozione delle metodologie Agile, come l’utilizzo dei fogli Google condivisi e l’implementazione, come nel primo Sprint, delle Github Board, ha permesso il buon sviluppo del progetto e ha evitato che cambiamenti di programma o imprevisti rappresentassero un problema, grazie appunto alla comunicazione veloce e agile tra tutti i membri del gruppo.
+* L’adozione delle metodologie Agile, come l’utilizzo dei fogli Google condivisi e l’implementazione, come nel primo Sprint, delle Github Board, ha permesso il buon sviluppo del progetto e ha evitato che cambiamenti di programma o imprevisti rappresentassero un problema, grazie appunto alla comunicazione veloce e agile tra tutti i membri del gruppo.
 
-Grazie alla maggior familiarità con i nuovi strumenti quali Git e i diversi framework Javascript, il team si ritiene soddisfatto della migliorata capacità di stimare i task e di essere coerenti con quanto riportato nello Sprint backlog. Ciò è visibile dal Burndown chart dove è mostrato che il total effort approssima molto meglio l’effort ideale, rispetto a quanto accaduto nel primo Sprint
+* Grazie alla maggior familiarità con i nuovi strumenti quali Git e i diversi framework Javascript, il team si ritiene soddisfatto della migliorata capacità di stimare i task e di essere coerenti con quanto riportato nello Sprint backlog. Ciò è visibile dal Burndown chart dove è mostrato che il total effort approssima molto meglio l’effort ideale, rispetto a quanto accaduto nel primo Sprint
 
 Cosa non ha funzionato:
 
-A volte i punti di forza hanno rappresentato anche delle debolezze: purtroppo è capitato che alcuni branch venissero lasciati troppo indietro rispetto ad altri, il che ha causato alcuni merge conflict e ha quindi portato via del tempo prezioso. Per far fronte a ciò, abbiamo ritenuto necessario fare il merge del Main branch nel ramo in questione, per ottenere le ultime modifiche strutturali e continuare a sviluppare le nuove features.
+* A volte i punti di forza hanno rappresentato anche delle debolezze: purtroppo è capitato che alcuni branch venissero lasciati troppo indietro rispetto ad altri, il che ha causato alcuni merge conflict e ha quindi portato via del tempo prezioso. Per far fronte a ciò, abbiamo ritenuto necessario fare il merge del Main branch nel ramo in questione, per ottenere le ultime modifiche strutturali e continuare a sviluppare le nuove features.
 
-L’implementazione della Continuous Integration con le Github Actions ha rappresentato un’enorme soddisfazione per la nostra squadra, ma arrivarci è stato tortuoso: inizialmente avevamo sottovalutato l’importanza delle variabili d’ambiente contenute nel file .env, perciò quando è venuto il momento di caricarle per renderle disponibili al deploy heroku, abbiamo incontrato non pochi problemi. 
+* L’implementazione della Continuous Integration con le Github Actions ha rappresentato un’enorme soddisfazione per la nostra squadra, ma arrivarci è stato tortuoso: inizialmente avevamo sottovalutato l’importanza delle variabili d’ambiente contenute nel file .env, perciò quando è venuto il momento di caricarle per renderle disponibili al deploy heroku, abbiamo incontrato non pochi problemi. 
 Riportiamo però che alla fine tutto si è risolto al meglio grazie alla determinazione al lavoro di squadra.
 
 Prossime Iterazioni:
 
-Da queste due iterazioni, riteniamo di aver imparato molto: per una migliore collaborazione, ci proponiamo di aumentare gli incontri in presenza; ciò non è sempre stato possibile data la diversa provenienza geografica dei membri del team.
+* Da queste due iterazioni, riteniamo di aver imparato molto: per una migliore collaborazione, ci proponiamo di aumentare gli incontri in presenza; ciò non è sempre stato possibile data la diversa provenienza geografica dei membri del team.
 Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per messaggi più veloci e meno formali, ma pensiamo di poter migliorare molto la qualità del nostro prodotto e soprattutto l'efficienza del nostro team.
 
-Inoltre, per le future iterazioni, riteniamo utile dedicare tempo all’analisi di prodotti simili al nostro già esistenti, per studiare i loro punti di forza e di debolezza.
+* Inoltre, per le future iterazioni, riteniamo utile dedicare tempo all’analisi di prodotti simili al nostro già esistenti, per studiare i loro punti di forza e di debolezza.
 
 ***
 
