@@ -198,7 +198,7 @@ Ci riteniamo compiaciuti in particolare della divisione dei compiti: siamo riusc
 
 Il nostro team ha fissato come goal di questo secondo sprint la naturale evoluzione della nostra webapp. Tenendo ben presente il framework dello sviluppo di un earliest testable product, il nostro team ha deciso di proseguire ad implementare le funzioni che avrebbero reso coerente e utile, per l’utente finale, il nostro prodotto software.
 Innanzitutto, abbiamo deciso di fixare e perfezionare quegli errori e quelle sbavature che erano ancora presenti dal primo Sprint: pur ritenendo di aver realizzato un prodotto completo e funzionante, ben diverso da un mockup, ci siamo resi conto della presenza di bug e incoerenze logiche ma, per essere un primo Sprint, abbiamo convenuto che fosse normale avere modi per migliorare la nostra applicazione.
-Abbiamo poi deciso di implementare una componente molto importante per l’utente: l’area personale, così da rendere disponibile una zona in cui mantenere salvate le informazioni personali e i dati relativi alla webapp; il che ha reso necessario l’implementazione di un metodo per l’autenticazione: l’uso dei bearer token JWT.
+Abbiamo poi deciso di implementare una componente molto importante per l’utente: l’area personale, così da rendere disponibile una zona in cui mantenere salvate le informazioni personali e i dati relativi alla webapp; il che ha reso necessario l’implementazione di un metodo per l’autenticazione: l’uso di JWT.
 Infine, il nostro team si è dedicato al perfezionamento del servizio di Continuous Delivery and Deployment Heroku e all’implementazione del servizio di Continuous Integration grazie alle Github Actions, con l’integrazione dei testing eseguiti col framework javascript consigliato a lezione: jest. Abbiamo quindi completato la pipeline. 
 
 Il nostro goal per questo sprint è quindi stato:
@@ -298,7 +298,7 @@ Prossime Iterazioni:
 * Da queste due iterazioni, riteniamo di aver imparato molto: per una migliore collaborazione, ci proponiamo di aumentare gli incontri in presenza; ciò non è sempre stato possibile data la diversa provenienza geografica dei membri del team.
 Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per messaggi più veloci e meno formali, ma pensiamo di poter migliorare molto la qualità del nostro prodotto e soprattutto l'efficienza del nostro team.
 
-* Inoltre, per le future iterazioni, riteniamo utile dedicare tempo all’analisi di prodotti simili al nostro già esistenti, per studiare i loro punti di forza e di debolezza.
+* Inoltre, per le future iterazioni, riteniamo utile dedicare tempo all’analisi di prodotti simili al nostro già esistenti, per studiare i loro punti di forza e di debolezza. Puntiamo poi a realizzare una seconda versione delle nostre API per una maggiore uniformità tra i dati in ingresso e in uscita e la contemporanea aggiunta di nuove funzioni quali la modifica di email e password dell'utente
 
 ***
 
