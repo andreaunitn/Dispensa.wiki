@@ -169,7 +169,7 @@ Per i meeting e daily scrum di gruppo abbiamo preferito la piattaforma Discord, 
 
 Nella pagina “testing” del documento “Sprint backlog” sono stati indicati alcuni test cases eseguibili con l’attuale versione delle nostre API. Questi si concentrano principalmente sulla ricerca di ricette tramite apposito url “./api/v1/ricette” con aggiunta di parametri come “ingredienti”, “titolo” e “id”. Con l’ampliarsi delle API nel prossimo Sprint, si aggiungeranno nuovi test cases relativi a login, registrazione e aggiunta ricette. Prevediamo di riuscire a provarli tutti e correggere le criticità.
 
-[Testing #1](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1417332111)
+[Tabella di Testing #1](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1417332111)
 
 ## Sprint Review
 
@@ -245,7 +245,7 @@ In generale, abbiamo cercato di evitare la restituzione di errori 500, preferend
 
 Questa fase ha per noi grande valore, poiché il nostro goal è di sviluppare un prodotto utile e coerente ma allo stesso tempo anche robusto e che garantisca un’elevata affidabilità.
 
-[Testing #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1773631951)
+[Tabella di Testing #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1773631951)
 
 ## Sprint Review
 ## Product Backlog Refinement
