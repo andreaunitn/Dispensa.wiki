@@ -229,7 +229,7 @@ Come nel primo Sprint, abbiamo svolto gli incontri sul nostro canale Discord. Qu
 ## Test Cases
 
 Durante il secondo Sprint, abbiamo dato molta più rilevanza a questa fase rispetto a quanto fatto nel primo Sprint. A lezione abbiamo capito quanto sia importante verificare che la nostra webapp faccia ciò che ci aspettiamo e non faccia ciò che non deve fare
-Abbiamo optato per un mix tra approccio Black box e White box, dedicando però maggior tempo al secondo.
+Abbiamo optato per un mix tra approccio Black box e White box, dedicando però maggior tempo al secondo per via di un uso intensivo di Human testing.
 
 Black box:
 
