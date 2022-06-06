@@ -235,7 +235,7 @@ Black box:
 
 Seguendo questo approccio più randomico, abbiamo inizialmente testato le criticità emerse dal primo Sprint. Ci siamo chiesti: “questo risultato è davvero quello che ci aspettiamo? è logicamente corretto? Può portare a vulnerabilità?”. In caso affermativo, siamo contenti. In caso negativo, ci siamo adoperati per correggere laddove necessario.
 
-White box:
+White box e Human testing:
 
 Con questo metodo, abbiamo condotto un testing con maggior criterio. Le fasi di testing non sono state guidate da chi avuto più a che fare con le API, bensì da chi non aveva troppa familiarità con esse, che ha comunque potuto apprendere velocemente grazie al documento presente su Apiary. Preferendo un team di tester principalmente composto da membri del team diversi rispetto a coloro che hanno implementato le API, siamo sicuri di aver svolto un testing privo di assunzioni e molto più scrupoloso di quanto avrebbe potuto fare lo sviluppatore dell’API stessa: quest’ultimo ha ben in mente come ha scritto le funzioni e il codice, ha perciò ormai delle assunzioni e bias difficilmente ignorabili.
 Riteniamo che la fase di Human testing sia stata molto più utile ed efficace rispetto a un approccio puramente Computer-based, che ha maggiormente scoperto errori “sintomi” di altro. Ecco perché abbiamo dedicato molto tempo a questa fase di analisi semantica e di ricerca di problemi, diversa dalla ricerca di soluzioni che è stata svolta successivamente.
