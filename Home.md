@@ -225,6 +225,24 @@ Come nel primo Sprint, abbiamo svolto gli incontri sul nostro canale Discord. Qu
 [Backlog e planning #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1180303974)
 
 ## Test Cases
+
+Durante il secondo Sprint, abbiamo dato molta più rilevanza a questa fase rispetto a quanto fatto nel primo Sprint. A lezione abbiamo capito quanto sia importante verificare che la nostra webapp faccia ciò che ci aspettiamo e non faccia ciò che non deve fare
+Abbiamo optato per un mix tra approccio Black box e White box, dedicando però maggior tempo al secondo.
+
+Black box:
+
+Seguendo questo approccio più randomico, abbiamo inizialmente testato le criticità emerse dal primo Sprint. Ci siamo chiesti: “questo risultato è davvero quello che ci aspettiamo? è logicamente corretto? Può portare a vulnerabilità?”. In caso affermativo, siamo contenti. In caso negativo, ci siamo adoperati per correggere laddove necessario.
+
+White box:
+
+Con questo metodo, abbiamo condotto un testing con maggior criterio. Le fasi di testing sono state guidate da chi ha avuto più a che fare con le API, e chi non aveva troppa familiarità con esse ha comunque potuto apprendere velocemente grazie al documento presente su Apiary. Avendo quindi una conoscenza profonda di ciò che avevamo sviluppato, abbiamo potuto testare le nostre API, esposte secondo il metodo REST, grazie all’utilizzo del framework Javascript jest, il tutto reso molto più comprensibile grazie all’integrazione del modulo coverage.
+Ispirati da come quest'ultimo ci mostrava i test, abbiamo realizzato una tabella di testing:
+Ogni riga rappresenta un caso di test e nelle colonne vi troviamo sezioni utili alla comprensione del caso di test come la sua descrizione, l’endpoint testato, eventuali pre-condizioni e, molto importante, il valore atteso e l’effettivo valore ritornato.
+
+In generale, abbiamo cercato di evitare la restituzione di errori 500, preferendo codici di stato conformi al documento [RFC  2616](https://datatracker.ietf.org/doc/html/rfc2616#section-6.1.1) dall’IETF accompagnati da risposte che aiutino la comprensione dell’errore.
+
+Questa fase ha per noi grande valore, poiché il nostro goal è di sviluppare un prodotto utile e coerente ma allo stesso tempo anche robusto e che garantisca un’elevata affidabilità.
+
 ## Sprint Review
 ## Product Backlog Refinement
 ## Sprint Retrospective
