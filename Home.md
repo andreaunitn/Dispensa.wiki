@@ -237,7 +237,11 @@ Seguendo questo approccio più randomico, abbiamo inizialmente testato le critic
 
 White box:
 
-Con questo metodo, abbiamo condotto un testing con maggior criterio. Le fasi di testing sono state guidate da chi ha avuto più a che fare con le API, e chi non aveva troppa familiarità con esse ha comunque potuto apprendere velocemente grazie al documento presente su Apiary. Avendo quindi una conoscenza profonda di ciò che avevamo sviluppato, abbiamo potuto testare le nostre API, esposte secondo il metodo REST, grazie all’utilizzo del framework Javascript jest, il tutto reso molto più comprensibile grazie all’integrazione del modulo coverage.
+Con questo metodo, abbiamo condotto un testing con maggior criterio. Le fasi di testing non sono state guidate da chi avuto più a che fare con le API, bensì da chi non aveva troppa familiarità con esse, che ha comunque potuto apprendere velocemente grazie al documento presente su Apiary. Preferendo tester diversi rispetto a coloro che hanno implementato le API, siamo sicuri di aver svolto un testing privo di assunzioni e molto più scrupoloso di quanto avrebbe potuto fare lo sviluppatore dell’API stessa: quest’ultimo ha ben in mente come ha scritto le funzioni e il codice, ha perciò ormai delle assunzioni e bias difficilmente ignorabili.
+Riteniamo che la fase di Human testing sia molto più utile ed efficace di un approccio puramente Computer-based, ecco perché abbiamo dedicato molto tempo a questa fase di ricerca di problemi, diversa dalla ricerca di soluzioni che è stata svolta successivamente.
+Effettivamente, grazie a questo metodo, siamo riusciti a pulire e perfezionare il nostro codice in punti di cui non ci saremmo mai accorti senza un’analisi approfondita svolta dai tester umani. Siamo quindi soddisfatti della qualità delle nostre API, tutte esposte secondo il metodo REST.
+
+I successivi test sono stati svolti grazie all’utilizzo del framework Javascript jest, il tutto reso molto più comprensibile grazie all’integrazione del modulo coverage.
 Ispirati da come quest'ultimo ci mostrava i test, abbiamo realizzato una tabella di testing:
 Ogni riga rappresenta un caso di test e nelle colonne vi troviamo sezioni utili alla comprensione del caso di test come la sua descrizione, l’endpoint testato, eventuali pre-condizioni e, molto importante, il valore atteso e l’effettivo valore ritornato.
 
