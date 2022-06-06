@@ -163,6 +163,8 @@ Per i meeting e daily scrum di gruppo abbiamo preferito la piattaforma Discord, 
 
 <img width="825" alt="sprint1" src="https://user-images.githubusercontent.com/43711362/172174329-c12b21bc-4f3c-439a-9981-517b205971f4.png">
 
+[Backlog e planning #1](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=2133497644)
+
 ## Test Cases
 
 Nella pagina “testing” del documento “Sprint backlog” sono stati indicati alcuni test cases eseguibili con l’attuale versione delle nostre API. Questi si concentrano principalmente sulla ricerca di ricette tramite apposito url “./api/v1/ricette” con aggiunta di parametri come “ingredienti”, “titolo” e “id”. Con l’ampliarsi delle API nel prossimo Sprint, si aggiungeranno nuovi test cases relativi a login, registrazione e aggiunta ricette. Prevediamo di riuscire a provarli tutti e correggere le criticità.
@@ -220,7 +222,7 @@ Come nel primo Sprint, abbiamo svolto gli incontri sul nostro canale Discord. Qu
 
 <img width="854" alt="sprint2" src="https://user-images.githubusercontent.com/43711362/172174760-b2594f23-2754-4252-bfaa-da1b4d2ea0a3.png">
 
-
+[Backlog e planning #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1180303974)
 
 ## Test Cases
 ## Sprint Review
