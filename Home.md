@@ -252,6 +252,22 @@ Questa fase ha per noi grande valore, poiché il nostro goal è di sviluppare un
 [Tabella di Testing #2](https://docs.google.com/spreadsheets/d/1EaWqgUImxsSL9Cv2jTvCzau1EvfrgUGRUj64-GO1YiY/edit#gid=1773631951)
 
 ## Sprint Review
+
+Durante questo meeting svolto al termine della seconda iterazione, ci siamo concentrati sullo svolgimento di una demo della Webapp “La Dispensa” che permettesse la collezione di pareri e feedback.
+In generale, il nostro team si definisce molto soddisfatto del prodotto software realizzato.
+
+Siamo contenti delle user stories che siamo riusciti ad implementare. Pur avendo a disposizione solo due iterazioni, pensiamo di aver sviluppato una web app completa, che presenta una logica di funzionamento ben strutturata e che possa risultare utile nella vita quotidiana dei nostri utenti ideali primari e secondari (studenti fuorisede e persone comuni). 
+Siamo consapevoli di non aver implementato tutte le user stories previste nel product backlog iniziale. Abbiamo però deciso di non eliminarle, poiché saranno protagoniste nelle prossime iterazioni. 
+Riteniamo che al momento il nostro prodotto sia comunque completo, coerente nel suo insieme e non manchi di nessuna funzione principale.
+
+Parlando dell’aspetto grafico, il team ha espresso parere positivo anche per la rivalutazione della GUI, inizialmente ritenuta secondaria. Abbiamo pensato di rendere lo stile grafico omogeneo, semplice e minimale. Con l’uso di colori simili per funzioni simili e viceversa, siamo sicuri di aver reso la nostra interfaccia grafica intuitiva ed esplicativa anche per un utente non esperto.
+
+Per migliorare l’usabilità della piattaforma, abbiamo anche aggiunto una pagina d’errore in modo che l’utente possa sempre tornare alla home e non si trovi mai faccia a faccia con un freddo e scarno ‘’’ {error: not found} ‘’’.
+Sempre a proposito di usabilità, il team concorda nella scelta della gestione degli errori restituiti all’utente dalle API: ogni errore è accompagnato da un messaggio esplicativo della causa, così da evitare di confondere l’utente.
+
+Infine, abbiamo ritenuto importante implementare anche una funzione non necessariamente riconducibile ad una user stories: Availability.
+La nostra webapp mantiene in memoria le informazioni, come gli ingredienti di un utente, così che siano sempre disponibili indipendentemente dal dispositivo d’uso. Pensiamo che ciò renda il prodotto più competitivo e coerente, poiché non è solo un semplice progetto locale, ma una web app funzionante e raggiungibile da chiunque grazie al deploy Heroku.
+
 ## Product Backlog Refinement
 ## Sprint Retrospective
 
