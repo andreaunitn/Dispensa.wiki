@@ -201,6 +201,16 @@ Il nostro goal per questo sprint è quindi stato:
 testare le API con jest
 
 ## Sprint Planning
+
+Prima di iniziare lo sprint, il nostro team ha ritenuto utile svolgere una nuova stima della nostra capacity per questo sprint: abbiamo preso questa decisione poiché le nostre competenze riguardo ai nuovi strumenti come Node.js, Github e le pratiche del framework SCRUM erano aumentate.
+
+Una volta stimato il nuovo carico di lavoro che avremmo poi consegnato, siamo passati alla distribuzione dei task per ogni membro del team. In conformità con quanto avvenuto nel primo Sprint, abbiamo diviso i compiti col criterio dell’apprendimento di nuove tecnologie e tecniche, e non per capacità e conoscenze già acquisite. Abbiamo però notato una tendenza, caratteristica per ognuno di noi, a “specializzarsi” nelle mansioni svolte maggiormente nel primo Sprint: riteniamo questa sia una vittoria, poiché siamo riusciti a confrontarci con nuove sfide (sprint #1) e abbiamo sviluppato passione e curiosità per le medesime (sprint #2).
+
+In seguito, grazie a una maggiore familiarità col framework SCRUM e le metodologie Agili, abbiamo realizzato il secondo Sprint backlog con cui siamo riusciti a rimanere ben coerenti.
+
+Pensiamo sia giusto sottolineare un acquisita maggiore sicurezza durante i meeting giornalieri: ogni componente del team ha sempre svolto un rapporto dettagliato del proprio lavoro agli altri membri del team, esponendo in modo chiaro e con riferimenti precisi (condividendo lo schermo agli altri) le nuove modifiche apportate al progetto. In particolare, nell’eventualità di una sottostima in story points per un certo task, i membri del team sono sempre stati d'accordo e dare priorità alla nuova criticità emersa in modo da essere coerenti con lo sprint backlog.
+Si è quindi dissipata l’iniziale lieve incertezza su cosa fare nei prossimi passi, ogni volta che una user story veniva completata o un problema si presentava.
+
 ## Test Cases
 ## Sprint Review
 ## Product Backlog Refinement
