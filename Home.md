@@ -158,6 +158,8 @@ Ogni membro del team è stato quindi invitato a partecipare attivamente al proge
 Nel corso dello Sprint ognuno ha rispettato bene i ruoli assegnati, nonostante sia capitato che qualche membro del team chiedesse un consiglio a un altro membro del team. Noi crediamo che, nonostante sia giusto avere dei ruoli assegnati, sia da favorire anche la collaborazione tra il team, a patto che non leda la divisione degli incarichi.
 Per i meeting e daily scrum di gruppo abbiamo preferito la piattaforma Discord, in quanto si è sempre rivelata perfetta per il team working, anche in altri corsi. 
 
+<img width="825" alt="sprint1" src="https://user-images.githubusercontent.com/43711362/172174329-c12b21bc-4f3c-439a-9981-517b205971f4.png">
+
 ## Test Cases
 
 Nella pagina “testing” del documento “Sprint backlog” sono stati indicati alcuni test cases eseguibili con l’attuale versione delle nostre API. Questi si concentrano principalmente sulla ricerca di ricette tramite apposito url “./api/v1/ricette” con aggiunta di parametri come “ingredienti”, “titolo” e “id”. Con l’ampliarsi delle API nel prossimo Sprint, si aggiungeranno nuovi test cases relativi a login, registrazione e aggiunta ricette. Prevediamo di riuscire a provarli tutti e correggere le criticità.
@@ -210,6 +212,12 @@ In seguito, grazie a una maggiore familiarità col framework SCRUM e le metodolo
 
 Pensiamo sia giusto sottolineare un acquisita maggiore sicurezza durante i meeting giornalieri: ogni componente del team ha sempre svolto un rapporto dettagliato del proprio lavoro agli altri membri del team, esponendo in modo chiaro e con riferimenti precisi (condividendo lo schermo agli altri) le nuove modifiche apportate al progetto. In particolare, nell’eventualità di una sottostima in story points per un certo task, i membri del team sono sempre stati d'accordo e dare priorità alla nuova criticità emersa in modo da essere coerenti con lo sprint backlog.
 Si è quindi dissipata l’iniziale lieve incertezza su cosa fare nei prossimi passi, ogni volta che una user story veniva completata o un problema si presentava.
+
+Come nel primo Sprint, abbiamo svolto gli incontri sul nostro canale Discord. Questo strumento si è dimostrato estremamente utile: organizzare video-riunioni è stato sempre semplice e immediato; inoltre, ci ha permesso di essere sempre in contatto via messaggi istantanei e di incentivare la collaborazione reciproca grazie alla condivisione dello schermo.
+
+<img width="854" alt="sprint2" src="https://user-images.githubusercontent.com/43711362/172174760-b2594f23-2754-4252-bfaa-da1b4d2ea0a3.png">
+
+
 
 ## Test Cases
 ## Sprint Review
