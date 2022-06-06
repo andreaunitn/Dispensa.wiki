@@ -87,7 +87,8 @@ root
     ├── inserimento_ricette.test.js
     ├── pagina_inesistente.test.js
     ├── ricerca_ricette.test.js
-    └── users.test.js
+    ├── users.test.js
+    └── visualizza_ingredienti.test.js
 
 ```
 
