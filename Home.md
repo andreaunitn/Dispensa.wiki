@@ -310,7 +310,7 @@ Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per 
 
 ## CI / CD
 
-
+<img width="510" alt="Schermata 2022-06-07 alle 15 36 34" src="https://user-images.githubusercontent.com/43711362/172394081-f7f31e14-8ee4-48b6-b937-f6b30fbaffea.png">
 
 ## Stack tecnologico utilizzato
 
