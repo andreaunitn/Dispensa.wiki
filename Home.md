@@ -317,9 +317,9 @@ Partendo dal browser, lato client, viene eseguita l'applicazione web. Utilizzand
 
 Il lato server della nostra applicazione presenta un'architettura REST-compliant ed è costituita da due componenti principali:
 
-1. Un server web ospitato dalla piattaforma Heroku. Al suo interno si trovano tutte le risorse che compongono la nostra applicazione come le pagine che implementano il front-end e i file di back-end, che si occupano di effettuare le operazioni HTTP (GET, POST, PUT). Attraverso l'utilizzo combinato dei moduli 'express' e 'mongoose', il server interagisce con le API e il database. Tutte le operazioni avvengono in modalità stateles.
+1. Un server web ospitato dalla piattaforma Heroku. Al suo interno si trovano tutte le risorse che compongono la nostra applicazione come le pagine che implementano il front-end e i file di back-end, che si occupano di effettuare le operazioni HTTP (GET, POST, PUT). Attraverso l'utilizzo combinato dei moduli 'express' e 'mongoose', il server interagisce con le API e il database. Tutte le operazioni avvengono in modalità stateless.
 
-2. Il database MongoDB Atlas Database. Al suo interno vengono memorizzate le nostre risorse web, rappresentate in formato JSON. In particolare sono presenti schemi che rappresentano gli ingredienti a disposizione dell'utente, tutte le ricette che possono essere cucinate e gli utenti stessi.
+2. Il database MongoDB. Al suo interno vengono memorizzate le nostre risorse web, rappresentate in formato JSON. In particolare sono presenti schemi che rappresentano gli ingredienti a disposizione dell'utente, tutte le ricette che possono essere cucinate e gli utenti stessi.
 
 ## CI / CD
 
