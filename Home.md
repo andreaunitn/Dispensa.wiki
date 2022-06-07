@@ -338,6 +338,13 @@ Il server Node.js si interfaccia al database attraverso il modulo "mongoose".
 
 * Jest: il modulo Javascript utilizzato per testare il codice, reso molto più visivamente comprensibile grazie all'aggiunta del modulo Coverage
 
+* HTML: il linguaggio di markup utilizzato per la struttura base delle pagine della UI
+
+* CSS: il linguaggio utilizzato per l’aspetto grafico delle pagine della UI, ha talvolta permesso la comparsa/scomparsa di pop-up per migliorare la User Experience
+
+* Javascript: il linguaggio principale della nostra webapp; è stato scelto per l’implementazione delle funzioni lato Server e lato Client. Per quest’ultimo, la maggior parte delle funzioni rispetta lo standard AJAX per interagire con le API
+
+* Swagger + Apiary: inizialmente abbiamo utilizzato Swagger per la documentazione delle API, ma abbiamo in seguito preferito utilizzare direttamente Apiary per rendere la documentazione più veloce e ottenere un risultato migliore 
 
 
 ## Conclusioni 
