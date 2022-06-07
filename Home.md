@@ -306,7 +306,7 @@ Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per 
 
 ## Diagramma infrastrutturale del deploy finale CI/CD 
 
-<img width="756" alt="Schermata 2022-06-07 alle 15 00 41" src="https://user-images.githubusercontent.com/43711362/172386286-d7dc9e22-a323-4f1a-8444-13e8324ffb3e.png">
+<img width="708" alt="Schermata 2022-06-07 alle 15 06 04" src="https://user-images.githubusercontent.com/43711362/172387293-0fa7be06-e0e0-4631-b408-71cf45eeefe3.png">
 
 ## Stack tecnologico utilizzato
 
