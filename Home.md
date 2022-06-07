@@ -18,6 +18,7 @@ I servizi descritti finora sono pubblici: non necessitano di alcuna registrazion
 | Andrea Tomasoni | [andrea.tomasoni-1@studenti.unitn.it](andrea.tomasoni-1@studenti.unitn.it) |209443 | [andreaunitn](https://github.com/andreaunitn)
 
 ## Links utili
+* Tour dell'App: [How to Demo](https://docs.google.com/document/d/1uyxvEBenOR-xQSHk5mu7apfSYWSKoWCMTFSY4O6R5Dw/edit?usp=sharing)
 * Wiki: [Repository Wiki](https://github.com/andreaunitn/Dispensa/wiki)
 * Documentazione apiary: [Documentazione apiary](https://dispensa.docs.apiary.io)
 * Deploy Heroku [Dispensa CD](http://ladispensa.herokuapp.com)
