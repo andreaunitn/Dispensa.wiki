@@ -270,6 +270,8 @@ La nostra webapp mantiene in memoria le informazioni, come gli ingredienti di un
 
 ## Product Backlog Refinement
 
+Al termine del secondo sprint abbiamo rivalutato un poco le nostre priorità per quanto riguarda i prossimi sviluppi del servizio. Abbiamo deciso di aggiungere alcune user stories per fornire agli utenti uno strumento di ricerca delle ricette ancora più preciso e utile, fornire agli utenti la possibilità di modificare il proprio profilo dopo la creazione e anche uno strumento per fare automaticamente le proporzioni tra le quantità di ingredienti e il numero di persone per cui si intende preparare la ricetta. Questo richiederà di modificare gli input delle nostre API rendendo necessaria la nascita di una seconda versione, di cui vogliamo rendere più coerenti i formati in cui i dati sono scambiati. Oltre a questo non sono state apportate altre modifiche rilevanti al nostro Product Backlog ma siamo sicuri che in futuro altre idee potranno migliorare la nostra web app.
+
 ## Sprint Retrospective
 
 Infine, il nostro team ha svolto un meeting per raccogliere le considerazioni di ciascuno per quanto riguarda lo svolgimento del secondo sprint, in modo da cogliere spunti di miglioramento per future iterazioni. 
