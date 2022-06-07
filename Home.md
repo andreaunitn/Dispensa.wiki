@@ -231,11 +231,11 @@ Come nel primo Sprint, abbiamo svolto gli incontri sul nostro canale Discord. Qu
 Durante il secondo Sprint, abbiamo dato molta più rilevanza a questa fase rispetto a quanto fatto nel primo Sprint. A lezione abbiamo capito quanto sia importante verificare che la nostra webapp faccia ciò che ci aspettiamo e non faccia ciò che non deve fare
 Abbiamo optato per un mix tra approccio Black box e White box, dedicando però maggior tempo al secondo per via di un uso intensivo di Human testing.
 
-Black box:
+**Black box:**
 
 Seguendo questo approccio più randomico, abbiamo inizialmente testato le criticità emerse dal primo Sprint. Ci siamo chiesti: “questo risultato è davvero quello che ci aspettiamo? è logicamente corretto? Può portare a vulnerabilità?”. In caso affermativo, siamo contenti. In caso negativo, ci siamo adoperati per correggere laddove necessario.
 
-White box e Human testing:
+**White box e Human testing:**
 
 Con questo metodo, abbiamo condotto un testing con maggior criterio. Le fasi di testing non sono state guidate da chi avuto più a che fare con le API, bensì da chi non aveva troppa familiarità con esse, che ha comunque potuto apprendere velocemente grazie al documento presente su Apiary. Preferendo un team di tester principalmente composto da membri del team diversi rispetto a coloro che hanno implementato le API, siamo sicuri di aver svolto un testing privo di assunzioni e molto più scrupoloso di quanto avrebbe potuto fare lo sviluppatore dell’API stessa: quest’ultimo ha ben in mente come ha scritto le funzioni e il codice, ha perciò ormai delle assunzioni e bias difficilmente ignorabili.
 Riteniamo che la fase di Human testing sia stata molto più utile ed efficace rispetto a un approccio puramente Computer-based, che ha maggiormente scoperto errori “sintomi” di altro. Ecco perché abbiamo dedicato molto tempo a questa fase di analisi semantica e di ricerca di problemi, diversa dalla ricerca di soluzioni che è stata svolta successivamente.
@@ -276,7 +276,7 @@ Al termine del secondo sprint abbiamo rivalutato un poco le nostre priorità per
 
 Infine, il nostro team ha svolto un meeting per raccogliere le considerazioni di ciascuno per quanto riguarda lo svolgimento del secondo sprint, in modo da cogliere spunti di miglioramento per future iterazioni. 
 
-Cosa ha funzionato:
+**Cosa ha funzionato:**
 
 * Siamo davvero soddisfatti di come abbiamo collaborato in squadra. 
 Nonostante l’interazione di persona sia stata rara, abbiamo lavorato insieme e separatamente: ognuno ha lavorato svolgendo diligentemente le proprie mansioni e, ad ogni merge, i singoli diversi file si tramutavano nella loro versione finale e soprattutto funzionante. In questo modo, abbiamo ridotto al minimo il numero di merge conflict.
@@ -288,14 +288,14 @@ Ognuno di noi aveva il proprio ruolo, ed era fondamentale che lo portasse avanti
 
 * Grazie alla maggior familiarità con i nuovi strumenti quali Git e i diversi framework Javascript, il team si ritiene soddisfatto della migliorata capacità di stimare i task e di essere coerenti con quanto riportato nello Sprint backlog. Ciò è visibile dal Burndown chart dove è mostrato che il total effort approssima molto meglio l’effort ideale, rispetto a quanto accaduto nel primo Sprint
 
-Cosa non ha funzionato:
+**Cosa non ha funzionato:**
 
 * A volte i punti di forza hanno rappresentato anche delle debolezze: purtroppo è capitato che alcuni branch venissero lasciati troppo indietro rispetto ad altri, il che ha causato alcuni merge conflict e ha quindi portato via del tempo prezioso. Per far fronte a ciò, abbiamo ritenuto necessario fare il merge del Main branch nel ramo in questione, per ottenere le ultime modifiche strutturali e continuare a sviluppare le nuove features.
 
 * L’implementazione della Continuous Integration con le Github Actions ha rappresentato un’enorme soddisfazione per la nostra squadra, ma arrivarci è stato tortuoso: inizialmente avevamo sottovalutato l’importanza delle variabili d’ambiente contenute nel file .env, perciò quando è venuto il momento di caricarle per renderle disponibili al deploy heroku, abbiamo incontrato non pochi problemi. 
 Riportiamo però che alla fine tutto si è risolto al meglio grazie alla determinazione al lavoro di squadra.
 
-Prossime Iterazioni:
+**Prossime Iterazioni:**
 
 * Da queste due iterazioni, riteniamo di aver imparato molto: per una migliore collaborazione, ci proponiamo di aumentare gli incontri in presenza; ciò non è sempre stato possibile data la diversa provenienza geografica dei membri del team.
 Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per messaggi più veloci e meno formali, ma pensiamo di poter migliorare molto la qualità del nostro prodotto e soprattutto l'efficienza del nostro team.
@@ -316,9 +316,9 @@ Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per 
 
 Come metodo per la Continuous Integration abbiamo implementato il file ``` node.js.yml ``` per utilizzare le Github Actions. Ad ogni push sul branch main, la pipeline di deployment è la seguente:
 
-* viene eseguita la Build della Webapp, lanciando il file index.js
-* tramite Jest, vengono eseguiti i file di test contenuti nella cartella “test”
-* infine, se tutti i test sono passati, viene eseguito il deploy dell’App su Heroku, il servizio utilizzato per il Continuous Deployment; altrimenti viene restituito un errore
+* viene eseguita la **Build** della Webapp, lanciando il file index.js
+* tramite Jest, vengono eseguiti i file di **Test** contenuti nella cartella “test”
+* infine, se tutti i test sono passati, viene eseguito il **Deploy** dell’App su Heroku, il servizio utilizzato per il Continuous Deployment; altrimenti viene restituito un errore
 
 
 ## Stack tecnologico utilizzato
@@ -327,24 +327,24 @@ Come metodo per la Continuous Integration abbiamo implementato il file ``` node.
 
 Nella figura sopra, troviamo il diagramma per l'insieme di tecnologie utilizzate per la realizzazione del nostro prodotto software "La Dispensa".
 
-* MongoDB: per la gestione dei dati persistenti, è stata utilizzato un database NoSQL, gestito attraverso MongoDB. I documenti presenti sul sistema contengono gli schemi degli oggetti gestiti dalla nostra App: le Ricette.
+* **MongoDB**: per la gestione dei dati persistenti, è stata utilizzato un database NoSQL, gestito attraverso MongoDB. I documenti presenti sul sistema contengono gli schemi degli oggetti gestiti dalla nostra App: le Ricette.
 Il server Node.js si interfaccia al database attraverso il modulo "mongoose".
 
-* Node.js: il codice del server è stato implementato con il framework Javascript "Node.js", per permettere l'esecuzione del linguaggio anche lato backend 
+* **Node.js**: il codice del server è stato implementato con il framework Javascript "Node.js", per permettere l'esecuzione del linguaggio anche lato backend 
 
-* Express: il modulo Javascript che ha permesso la realizzazione di un servizio con API RESTful e complete di supporto ai metodi HTTP (GET, POST, PUT)
+* **Express**: il modulo Javascript che ha permesso la realizzazione di un servizio con API RESTful e complete di supporto ai metodi HTTP (GET, POST, PUT)
 
-* Mongoose: il modulo che ha fornito l'interfaccia con l'istanza di MongoDB, gestendo la connessione e lo scambio di messaggi e documenti in formato JSON
+* **Mongoose**: il modulo che ha fornito l'interfaccia con l'istanza di MongoDB, gestendo la connessione e lo scambio di messaggi e documenti in formato JSON
 
-* Jest: il modulo Javascript utilizzato per testare il codice, reso molto più visivamente comprensibile grazie all'aggiunta del modulo Coverage
+* **Jest**: il modulo Javascript utilizzato per testare il codice, reso molto più visivamente comprensibile grazie all'aggiunta del modulo Coverage
 
-* HTML: il linguaggio di markup utilizzato per la struttura base delle pagine della UI
+* **HTML**: il linguaggio di markup utilizzato per la struttura base delle pagine della UI
 
-* CSS: il linguaggio utilizzato per l’aspetto grafico delle pagine della UI, ha talvolta permesso la comparsa/scomparsa di pop-up per migliorare la User Experience
+* **CSS**: il linguaggio utilizzato per l’aspetto grafico delle pagine della UI, ha talvolta permesso la comparsa/scomparsa di pop-up per migliorare la User Experience
 
-* Javascript: il linguaggio principale della nostra webapp; è stato scelto per l’implementazione delle funzioni lato Server e lato Client. Per quest’ultimo, la maggior parte delle funzioni rispetta lo standard AJAX per interagire con le API
+* **Javascript**: il linguaggio principale della nostra webapp; è stato scelto per l’implementazione delle funzioni lato Server e lato Client. Per quest’ultimo, la maggior parte delle funzioni rispetta lo standard AJAX per interagire con le API
 
-* Swagger + Apiary: inizialmente abbiamo utilizzato Swagger per la documentazione delle API, ma abbiamo in seguito preferito utilizzare direttamente Apiary per rendere la documentazione più veloce e ottenere un risultato migliore 
+* **Swagger + Apiary**: inizialmente abbiamo utilizzato Swagger per la documentazione delle API, ma abbiamo in seguito preferito utilizzare direttamente Apiary per rendere la documentazione più veloce e ottenere un risultato migliore 
 
 
 ## Conclusioni 
