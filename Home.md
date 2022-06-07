@@ -330,7 +330,15 @@ Nella figura sopra, troviamo il diagramma per l'insieme di tecnologie utilizzate
 * MongoDB: per la gestione dei dati persistenti, è stata utilizzato un database NoSQL, gestito attraverso MongoDB. I documenti presenti sul sistema contengono gli schemi degli oggetti gestiti dalla nostra App: le Ricette.
 Il server Node.js si interfaccia al database attraverso il modulo "mongoose".
 
-* Node.js: il codice del server backend è scritto c
+* Node.js: il codice del server è stato implementato con il framework Javascript "Node.js", per permettere l'esecuzione del linguaggio anche lato backend 
+
+* Express: il modulo Javascript che ha permesso la realizzazione di un servizio con API RESTful e complete di supporto ai metodi HTTP (GET, POST, PUT)
+
+* Mongoose: il modulo che ha fornito l'interfaccia con l'istanza di MongoDB, gestendo la connessione e lo scambio di messaggi e documenti in formato JSON
+
+* Jest: il modulo Javascript utilizzato per testare il codice, reso molto più visivamente comprensibile grazie all'aggiunta del modulo Coverage
+
+
 
 ## Conclusioni 
  
