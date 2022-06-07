@@ -262,7 +262,7 @@ Riteniamo che al momento il nostro prodotto sia comunque completo, coerente nel 
 
 Parlando dell’aspetto grafico, il team ha espresso parere positivo anche per la rivalutazione della GUI, inizialmente ritenuta secondaria. Abbiamo pensato di rendere lo stile grafico omogeneo, semplice e minimale. Con l’uso di colori simili per funzioni simili e viceversa, siamo sicuri di aver reso la nostra interfaccia grafica intuitiva ed esplicativa anche per un utente non esperto.
 
-Per migliorare l’usabilità della piattaforma, abbiamo anche aggiunto una pagina d’errore in modo che l’utente possa sempre tornare alla home e non si trovi mai faccia a faccia con un freddo e scarno ‘’’ {error: not found} ‘’’.
+Per migliorare l’usabilità della piattaforma, abbiamo anche aggiunto una pagina d’errore in modo che l’utente possa sempre tornare alla home e non si trovi mai faccia a faccia con un freddo e scarno ``` {error: not found} ```.
 Sempre a proposito di usabilità, il team concorda nella scelta della gestione degli errori restituiti all’utente dalle API: ogni errore è accompagnato da un messaggio esplicativo della causa, così da evitare di confondere l’utente.
 
 Infine, abbiamo ritenuto importante implementare anche una funzione non necessariamente riconducibile ad una user stories: Availability.
@@ -311,6 +311,13 @@ Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per 
 ## CI / CD
 
 <img width="510" alt="Schermata 2022-06-07 alle 15 36 34" src="https://user-images.githubusercontent.com/43711362/172394081-f7f31e14-8ee4-48b6-b937-f6b30fbaffea.png">
+
+Come metodo per la Continuous Integration abbiamo implementato il file ``` node.js.yml ``` per utilizzare le Github Actions. Ad ogni push sul branch main, la pipeline di deployment è la seguente:
+
+* viene eseguita la Build della Webapp, lanciando il file index.js
+* tramite Jest, vengono eseguiti i file di test contenuti nella cartella “test”
+* infine viene eseguito il deploy dell’App su Heroku, il servizio utilizzato per il Continuous Deployment
+
 
 ## Stack tecnologico utilizzato
 
