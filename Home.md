@@ -318,12 +318,19 @@ Come metodo per la Continuous Integration abbiamo implementato il file ``` node.
 
 * viene eseguita la Build della Webapp, lanciando il file index.js
 * tramite Jest, vengono eseguiti i file di test contenuti nella cartella “test”
-* infine viene eseguito il deploy dell’App su Heroku, il servizio utilizzato per il Continuous Deployment
+* infine, se tutti i test sono passati, viene eseguito il deploy dell’App su Heroku, il servizio utilizzato per il Continuous Deployment; altrimenti viene restituito un errore
 
 
 ## Stack tecnologico utilizzato
 
 <img width="878" alt="Schermata 2022-06-06 alle 22 52 47" src="https://user-images.githubusercontent.com/43711362/172247250-a6cf486a-5282-4a1c-9ebf-90c70b7abe2c.png">
+
+Nella figura sopra, troviamo il diagramma per l'insieme di tecnologie utilizzate per la realizzazione del nostro prodotto software "La Dispensa".
+
+* MongoDB: per la gestione dei dati persistenti, è stata utilizzato un database NoSQL, gestito attraverso MongoDB. I documenti presenti sul sistema contengono gli schemi degli oggetti gestiti dalla nostra App: le Ricette.
+Il server Node.js si interfaccia al database attraverso il modulo "mongoose".
+
+* Node.js: il codice del server backend è scritto c
 
 ## Conclusioni 
  
