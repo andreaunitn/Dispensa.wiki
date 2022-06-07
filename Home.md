@@ -311,15 +311,15 @@ Abbiamo ben collaborato anche attraverso le piattaforme Discord e Telegram, per 
 
 <img width="708" alt="Schermata 2022-06-07 alle 15 06 04" src="https://user-images.githubusercontent.com/43711362/172387293-0fa7be06-e0e0-4631-b408-71cf45eeefe3.png">
 
-L'architettura che è stata utilizzata per la realizzazione della WebApp rispecchia il modello Client/Server.
+La nostra Webapp è costruita sull'architettura Client-Server.
 
 Partendo dal browser, lato client, viene eseguita l'applicazione web. Utilizzando il protocollo HTTP vengono inviate le richieste al server remoto che ritorna in modo opportuno le pagine web per poter essere visualizzate. Le funzioni Javascript, eseguite lato client in modo asincrono con l'utilizzo di AJAX, si occupano di interrogare le API, che ritornano risposte in formato JSON.
 
-Il lato server della nostra applicazione presenta un'architettura REST-compliant ed è costituita da due componenti principali:
+Il lato server della nostra applicazione presenta un'architettura conforme allo standard REST. È costituita da due componenti principali:
 
-1. Un server web ospitato dalla piattaforma Heroku. Al suo interno si trovano tutte le risorse che compongono la nostra applicazione come le pagine che implementano il front-end e i file di back-end, che si occupano di effettuare le operazioni HTTP (GET, POST, PUT). Attraverso l'utilizzo combinato dei moduli 'express' e 'mongoose', il server interagisce con le API e il database. Tutte le operazioni avvengono in modalità stateless.
+* Un server web hosted sul servizio di CD Heroku. Al suo interno si trovano tutte le risorse che compongono la nostra applicazione come le pagine che implementano il front-end e i file di back-end, che si occupano di effettuare le operazioni HTTP (GET, POST, PUT). Attraverso l'utilizzo combinato dei moduli 'express' e 'mongoose', il server interagisce con le API e il database. Tutte le operazioni avvengono in modalità stateless.
 
-2. Il database MongoDB. Al suo interno vengono memorizzate le nostre risorse web, rappresentate in formato JSON. In particolare sono presenti schemi che rappresentano gli ingredienti a disposizione dell'utente, tutte le ricette che possono essere cucinate e gli utenti stessi.
+* Il database MongoDB. Al suo interno vengono memorizzate le nostre risorse web persistentemente, rappresentate in formato JSON. In particolare sono presenti schemi che rappresentano gli ingredienti a disposizione dell'utente, tutte le ricette che possono essere cucinate e gli utenti stessi.
 
 ## CI / CD
 
